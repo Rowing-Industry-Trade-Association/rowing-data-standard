@@ -43,7 +43,7 @@ _NATIVE_NAMES = {
 
 
 def read_fit(path: str | Path) -> RowingSession:
-    """Parse ``path`` and return a session in physical units (1.0-RC)."""
+    """Parse ``path`` and return a session in physical units (1.0)."""
     fit = FitFile(str(path), check_crc=False)
     messages = list(fit.messages)
     our_indexes = _developer_indexes_for_app(messages)
@@ -204,7 +204,7 @@ def _our_developer_fields(
                     "warning",
                     "field_scale",
                     f"{registry.name} (ID {registry.field_id}) has file scale "
-                    f"{file_scale}, 1.0-RC scale is {registry.scale}; "
+                    f"{file_scale}, 1.0 scale is {registry.scale}; "
                     "decoded with v0.1 units, not converted",
                 )
             )

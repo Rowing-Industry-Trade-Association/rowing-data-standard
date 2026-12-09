@@ -4,12 +4,11 @@
 
 An example Python implementation of the [Rowing Data Standard](../spec/FIT_STANDARD.md).
 
-This package implements part of **1.0-RC**, the release candidate for 1.0 (see
-[Scope](#scope)). The standard may still change before the final 1.0.
+This package implements part of **1.0** (see [Scope](#scope)).
 
 ## Scope
 
-Implements 1.0-RC **§4 native FIT fields**, **§5.1 core metrics** (IDs 0–9
+Implements 1.0 **§4 native FIT fields**, **§5.1 core metrics** (IDs 0–9
 and 19), and Session **RecordingStrategy** (ID 10), under
 application UUID `89e86158-6d47-5c98-9d46-7d29437f27b9`. Producers write
 protocol version 1 in `DeveloperDataId.application_version`. A file that omits
@@ -73,7 +72,7 @@ Use Python 3.11 or later.
 from pathlib import Path
 from rowing_data import STANDARD_VERSION, read_fit, validate, write_fit
 
-assert STANDARD_VERSION == "1.0-RC"
+assert STANDARD_VERSION == "1.0"
 session = read_fit("workout.fit")
 write_fit(session, Path("copy.fit"))
 issues = validate(session)  # includes warnings captured during read_fit

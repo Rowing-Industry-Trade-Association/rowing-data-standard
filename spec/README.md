@@ -5,9 +5,8 @@ repository exists to support editing it.
 
 ## Status
 
-**1.0-RC, the release candidate for 1.0.** Build against it and report what you
-find; changes before the final 1.0 are limited to what implementation shows is
-needed.
+**1.0**, the first published version. Build against it, and report what you
+find in the issue tracker.
 
 `main` is the working text between releases. A tagged GitHub release is a
 published version, released by RITA's Data Standards Working Group twice a

@@ -1,4 +1,4 @@
-"""Registry matches the 1.0-RC assigned core fields."""
+"""Registry matches the 1.0 assigned core fields."""
 
 from __future__ import annotations
 
@@ -49,7 +49,7 @@ EXPECTED_NATIVE_SCALES = {
 
 
 def test_standard_version_is_1_0_rc() -> None:
-    assert STANDARD_VERSION == "1.0-RC"
+    assert STANDARD_VERSION == "1.0"
 
 
 def test_application_uuid_is_uuid5_dns_rowingdata() -> None:

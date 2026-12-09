@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | draft |
+| **Status** | adopted |
 | **Author** | Joris Blaak |
 | **Created** | 2026-11-20 |
 | **Issue** | #69 |

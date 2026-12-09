@@ -1,13 +1,10 @@
 # Rowing Data Standard for Garmin FIT Format
 
-> ### Release candidate — 1.0-RC
+> ### Version 1.0
 >
-> This is the **release candidate for version 1.0**, the first version of the
-> standard published by RITA's Data Standards Working Group. The field IDs,
-> scales and units in it are what 1.0 is intended to contain. It is published so
-> implementers can build against it and report problems before the final 1.0.
-> Changes before 1.0 are limited to what implementing this candidate shows is
-> needed, and each one is listed in the 1.0 release notes.
+> This is **version 1.0**, the first published version of the standard,
+> adopted on 8 December 2026. Cite the tagged release, not `main`: `main` is the
+> working text for the next release.
 >
 > **Origin.** This standard grew out of the rowing FIT developer field
 > specification written by Sander Roosendaal (Rowsandall). His work is the basis
@@ -18,7 +15,7 @@
 > tracker, proposals and implementation work all live here. Earlier copies
 > elsewhere are superseded and should not be used or cited.
 
-**Version:** 1.0-RC — release candidate for 1.0  
+**Version:** 1.0  
 **Maintained by:** [Rowing Industry Trade Association](https://rowingindustry.com) Data Standards Working Group  
 **Application ID:** `89e86158-6d47-5c98-9d46-7d29437f27b9` (UUID v5 from DNS:rowingdata)  
 **Licence:** © 2026 Rowing Industry Trade Association and the Rowing Data Standard contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [`LICENSE.md`](../LICENSE.md).

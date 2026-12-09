@@ -1,4 +1,4 @@
-"""Write a RowingSession to a Garmin FIT file (1.0-RC, core fields)."""
+"""Write a RowingSession to a Garmin FIT file (1.0, core fields)."""
 
 from __future__ import annotations
 
