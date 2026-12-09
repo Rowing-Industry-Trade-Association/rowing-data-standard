@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="spec/FIT_STANDARD.md"><img alt="Specification: 1.0-RC" src="https://img.shields.io/badge/spec-1.0--RC-orange"></a>
+  <a href="spec/FIT_STANDARD.md"><img alt="Specification: 1.0" src="https://img.shields.io/badge/spec-1.0-brightgreen"></a>
   <a href="LICENSE.md"><img alt="Spec licence: CC BY 4.0" src="https://img.shields.io/badge/spec%20licence-CC%20BY%204.0-lightgrey"></a>
   <a href="LICENSE.md"><img alt="Code licence: Apache 2.0" src="https://img.shields.io/badge/code%20licence-Apache%202.0-blue"></a>
   <a href="https://github.com/Rowing-Industry-Trade-Association/rowing-data-standard/actions/workflows/python.yml"><img alt="Python library CI" src="https://github.com/Rowing-Industry-Trade-Association/rowing-data-standard/actions/workflows/python.yml/badge.svg"></a>
@@ -28,10 +28,8 @@
 ---
 
 > [!IMPORTANT]
-> **1.0 release candidate.** This is the candidate for the first version of the
-> standard RITA publishes. Build against it and report what you find: changes
-> before the final 1.0 are limited to what implementation shows is needed, and
-> each is listed in the 1.0 release notes. Cite a tagged release, not `main`.
+> **Version 1.0** is the first published version of the standard. Build against
+> it and report what you find. Cite a tagged release, not `main`.
 
 ## Why
 
@@ -79,7 +77,7 @@ and open to recommendations from anyone in the industry.
 
 ### Python library
 
-[`python/`](python/README.md) implements part of 1.0-RC: native FIT fields, core
+[`python/`](python/README.md) implements part of 1.0: native FIT fields, core
 developer fields 0–9 and 19, StrokeRate 93, and Session RecordingStrategy 10.
 It does not yet implement oarlock, dual-oarlock or in-stroke curves.
 

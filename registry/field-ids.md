@@ -1,7 +1,7 @@
 # Developer field ID registry
 
-> **Release candidate.** The allocations below are those of
-> [`spec/FIT_STANDARD.md`](../spec/FIT_STANDARD.md) 1.0-RC, proposed for 1.0.
+> The allocations below are those of
+> [`spec/FIT_STANDARD.md`](../spec/FIT_STANDARD.md) 1.0.
 > Where this table and the specification disagree, **the specification is
 > authoritative** and the disagreement is a bug — please report it.
 

@@ -189,7 +189,7 @@ def test_mismatched_file_scale_warns_and_uses_v01_units(tmp_path: Path) -> None:
 
     loaded = read_fit(path)
     assert any(issue.code == "field_scale" for issue in loaded.read_issues)
-    # 1.0-RC treats raw 142 as millimetres, not 1.42 m.
+    # 1.0 treats raw 142 as millimetres, not 1.42 m.
     assert loaded.records[0].drive_length_mm == 142
     assert any(issue.code == "field_scale" for issue in validate(loaded))
 
